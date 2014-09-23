@@ -3,7 +3,7 @@
 The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fauxjax data, remove individual fauxjax handlers, retrieve an array of all the real ajax calls that have occurred, and retrieve an array of all the unused fauxjax handlers. 
 
 ## Creating Fauxjax Handlers 
-* `$.fauxjax(settings)`
+* `$.fauxjax.newHandler(settings)`
   * `settings`: An object which defines the settings to use for the faked request.
       * `url`: A string specifying the url that you want to fake.
       * `type`: A case-insensitive string specifying what HTTP method to match.
@@ -18,8 +18,8 @@ The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fau
 
 ## Clearing Fauxjax
 * `$.fauxjax.clear()`: Removes all fauxjax handlers and resets fauxjax arrays.
-* `$.fauxjax.removeFaux(id)`: Remove a single fauxjax handler. `id` is the string returned from `$.fauxjax`.
+* `$.fauxjax.removeHandler(id)`: Remove a single fauxjax handler. `id` is the string returned from `$.fauxjax`.
 
 ## Request Statistics
-* `$.fauxjax.unfiredFauxHandlers()`: An array containing all faux handlers that have not been used.
-* `$.fauxjax.realAjaxCalls()`: An array containing all unmocked Ajax calls that were made.
+* `$.fauxjax.unfiredHandlers()`: An array containing all faux handlers that have not been used.
+* `$.fauxjax.realAjaxRequests()`: An array containing all unmocked Ajax calls that were made.
