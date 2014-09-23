@@ -10,5 +10,5 @@ $.fauxjax.clear();
 var id = $.fauxjax({
    ...
 });
-$.fauxjax.removeFaux(id);
+$.fauxjax.removeHandler(id);
 ```
