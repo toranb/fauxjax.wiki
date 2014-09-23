@@ -18,7 +18,7 @@ The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fau
 
 ## Clearing Fauxjax
 * `$.fauxjax.clear()`: Removes all fauxjax handlers and resets fauxjax arrays.
-* `$.fauxjax.removeHandler(id)`: Remove a single fauxjax handler. `id` is the string returned from `$.fauxjax`.
+* `$.fauxjax.removeHandler(id)`: Remove a single fauxjax handler. `id` is the string returned from `$.fauxjax.newHandler()`.
 
 ## Request Statistics
 * `$.fauxjax.unfiredHandlers()`: An array containing all faux handlers that have not been used.
