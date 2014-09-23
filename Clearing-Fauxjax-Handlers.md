@@ -7,7 +7,7 @@ $.fauxjax.clear();
 # Remove a Single Fauxjax Handler
 
 ``` javascript
-var id = $.fauxjax({
+var id = $.fauxjax.newHandler({
    ...
 });
 $.fauxjax.removeHandler(id);
