@@ -18,7 +18,7 @@ This `html` file demonstrates a simple usage of fauxjax to provide a json respon
     <div id="faux-data"></div>
     <script>
       // Create a fauxjax handler to return the fake response
-      $.fauxjax.newHandler({
+      $.fauxjax.new({
         type: "GET",
         url: "/faux-request",
         responseText: {fauxResponse: "This is fake data returned by fauxjax"}
