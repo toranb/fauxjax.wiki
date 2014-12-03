@@ -6,7 +6,7 @@ The following are the default settings for Fauxjax. That is when creating a Faux
 $.fauxjax.settings = {
     status:        200,
     statusText:    "OK",
-    responseTime:  500,
+    responseTime:  0,
     isTimeout:     false,
     contentType:   'text/plain',
     responseText:  '',
@@ -18,9 +18,9 @@ $.fauxjax.settings = {
 
 It’s also possible to define global defaults for all Fauxjax requests by overwriting the $.fauxjax.settings object.
 
-For example to speed up your tests you would possibly want to set `responseTime` to zero. 
+For example to simulate latency from the server in responding to your ajax requests you would increase the value of `responseTime`. 
 ``` javascript
-$.fauxjax.settings.responseTime = 0;
+$.fauxjax.settings.responseTime = 5000;
 ```
 
 Or use json for the default contentType
