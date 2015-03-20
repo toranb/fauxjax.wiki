@@ -5,5 +5,5 @@ confirmFakes = ->
   for handler in $.fauxjax.unfired()
     ok(false, "Faked url not used: #{handler.url}")
   for ajaxCall in $.fauxjax.unhandled()
-    ok(false, "[#{ajaxCall.type}] Ajax call not faked: #{ajaxCall.url}")
+    ok(false, "[#{ajaxCall.method}] Ajax call not faked: #{ajaxCall.url}")
 ```
