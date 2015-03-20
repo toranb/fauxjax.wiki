@@ -19,14 +19,14 @@ This `html` file demonstrates a simple usage of fauxjax to provide a json respon
     <script>
       // Create a fauxjax handler to return the fake response
       $.fauxjax.new({
-        type: "GET",
+        method: "GET",
         url: "/faux-request",
         responseText: {fauxResponse: "This is fake data returned by fauxjax"}
       })
 
       // The ajax call will now get the data returned from our fauxjax handler
       $.ajax({
-        type: "GET",
+        method: "GET",
         url: "/faux-request",
         success: function(data, textStatus, xhr) {
           var data = JSON.parse(data);
