@@ -25,5 +25,5 @@ $.fauxjax.settings.responseTime = 5000;
 
 Or use json for the default contentType
 ``` javascript
-$.fauxjax.settings.contentType = 'text/json';
+$.fauxjax.settings.contentType = 'application/json';
 ```
