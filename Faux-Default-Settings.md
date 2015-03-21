@@ -8,9 +8,9 @@ $.fauxjax.settings = {
     statusText:    "OK",
     responseTime:  0,
     isTimeout:     false,
-    contentType:   'text/plain',
+    contentType:   'application/x-www-form-urlencoded; charset=UTF-8',
     responseText:  '',
-    headers:       {'content-type' : 'text/plain'}
+    headers:       {'content-type' : 'application/x-www-form-urlencoded; charset=UTF-8'}
     };
 ```
 
