@@ -13,7 +13,7 @@ The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fau
       * `statusText`: A string that specifies the human readable HTTP response code description.
       * `responseTime`: An integer that specifies simulated request latency (in milliseconds).
       * `isTimeout`: A boolean that specifies if fauxjax will force a timeout on the request.
-      * `contentType`: A string which specifies the content type for the response.
+      * `contentType`: A string which specifies the content type of the data being sent to the server.
       * `responseText`: A string or object specifying the return data for the request.
 
 ## Clearing Fauxjax
