@@ -29,7 +29,6 @@ This `html` file demonstrates a simple usage of fauxjax to provide a json respon
         method: "GET",
         url: "/faux-request",
         success: function(data, textStatus, xhr) {
-          var data = JSON.parse(data);
           $("#faux-data").html("<h3>Faux Response:</h3> " + data.fauxResponse);
         }
       });
