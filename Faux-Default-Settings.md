@@ -8,9 +8,8 @@ $.fauxjax.settings = {
     statusText:    "OK",
     responseTime:  0,
     isTimeout:     false,
-    contentType:   'application/x-www-form-urlencoded; charset=UTF-8',
-    responseText:  '',
-    headers:       {'content-type' : 'application/x-www-form-urlencoded; charset=UTF-8'}
+    responseContent:  '',
+    headers:       {}
     };
 ```
 
@@ -21,9 +20,4 @@ It’s also possible to define global defaults for all Fauxjax requests by overw
 For example to simulate latency from the server in responding to your ajax requests you would increase the value of `responseTime`. 
 ``` javascript
 $.fauxjax.settings.responseTime = 5000;
-```
-
-Or use json for the default contentType
-``` javascript
-$.fauxjax.settings.contentType = 'application/json';
 ```
