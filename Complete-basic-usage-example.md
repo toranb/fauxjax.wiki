@@ -22,7 +22,7 @@ This `html` file demonstrates a simple usage of fauxjax to provide a json respon
         request: {
           method: "GET",
           url: "/faux-request"
-        }
+        },
         response: {
           content: {fauxResponse: "This is fake data returned by fauxjax"}
         }
