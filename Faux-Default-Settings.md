@@ -9,7 +9,8 @@ $.fauxjax.settings = {
     responseTime:  0,
     isTimeout:     false,
     content:  '',
-    headers:       {}
+    headers:       {},
+    strictMatching: true
     };
 ```
 
