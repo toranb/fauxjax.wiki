@@ -8,7 +8,7 @@ $.fauxjax.settings = {
     statusText:    "OK",
     responseTime:  0,
     isTimeout:     false,
-    responseContent:  '',
+    content:  '',
     headers:       {}
     };
 ```
