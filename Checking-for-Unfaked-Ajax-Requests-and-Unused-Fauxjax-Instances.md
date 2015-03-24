@@ -3,7 +3,7 @@ When I am writing JavaScript tests I like to make sure that all requests are moc
 ``` coffeescript
 confirmFakes = ->
   for handler in $.fauxjax.unfired()
-    ok(false, "Faked url not used: #{handler.url}")
+    ok(false, "Faked url not used: #{handler.request.url}")
   for ajaxCall in $.fauxjax.unhandled()
     ok(false, "[#{ajaxCall.method}] Ajax call not faked: #{ajaxCall.url}")
 ```
