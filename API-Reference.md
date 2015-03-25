@@ -33,4 +33,13 @@ By default fauxjax has `strictMatching` set to `true`. This means that fauxjax w
 $.fauxjax.settings.strictMatching = false
 ```
 
-With `strictMatching` set to false fauxjax will only match the attributes that you provide to the `request` object in `$.fauxjax.new`. `url` will be the only required value. 
+With `strictMatching` set to `false` fauxjax will only match the attributes that you provide to the `request` object in `$.fauxjax.new`. `url` will be the only required value. 
+
+## Debugging
+By default fauxjax has `debug` set to `false`. You can tell fauxjax to provide some debug information by setting
+
+``` javascript
+$.fauxjax.settings.debug = true
+```
+
+When `debug` is set to `true` fauxjax will provide some console logs that can assist in determining why a request is not being faked when you expect it to be. 
