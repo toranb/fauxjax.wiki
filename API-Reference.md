@@ -25,6 +25,7 @@ The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fau
 ## Request Statistics
 * `$.fauxjax.unfired()`: An array containing all faux handlers that have not been used.
 * `$.fauxjax.unhandled()`: An array containing all unmocked Ajax requests that were made.
+* `$.fauxjax.fakedAjaxCalls()`: An array containing all the faked ajax requests.
 
 ## Strict Matching
 By default fauxjax has `strictMatching` set to `true`. This means that fauxjax will expect the url, method, data and headers in a fauxjax instance to match all of those attributes on a real request in order to fake the request. You can tell fauxjax to be more lenient with the matching by setting 
