@@ -9,6 +9,7 @@ $.fauxjax.settings = {
     responseTime:  0,
     isTimeout:     false,
     content:  '',
+    contentType: 'application/x-www-form-urlencoded',
     headers:       {},
     strictMatching: true
     };
