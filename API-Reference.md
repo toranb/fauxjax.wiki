@@ -10,6 +10,7 @@ The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fau
         * `method`: A case-insensitive string specifying what HTTP method to match.
         * `data`: An object matching post data.
         * `headers`: An object whose keys are used to determine if a request should be faked.
+        * `contentType`: A string specifying the type of data being sent to the server.
       * `response`: An object containing the information which will be returned from a faked request.
         * `status`: An integer that specifies a valid HTTP response code.
         * `statusText`: A string that specifies the human readable HTTP response code description.
@@ -28,7 +29,7 @@ The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fau
 * `$.fauxjax.fakedAjaxCalls()`: An array containing all the faked ajax requests.
 
 ## Strict Matching
-By default fauxjax has `strictMatching` set to `true`. This means that fauxjax will expect the url, method, data and headers in a fauxjax instance to match all of those attributes on a real request in order to fake the request. You can tell fauxjax to be more lenient with the matching by setting 
+By default fauxjax has `strictMatching` set to `true`. This means that fauxjax will expect the url, method, data, contentType and headers in a fauxjax instance to match all of those attributes on a real request in order to fake the request. You can tell fauxjax to be more lenient with the matching by setting 
 
 ``` javascript
 $.fauxjax.settings.strictMatching = false
