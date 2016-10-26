@@ -6,7 +6,7 @@ The Fauxjax API is rather simple. You can create fauxjax handlers, clear all fau
 * `$.fauxjax.new(settings)`
   * `settings`: An object which defines the settings to use for the faked request.
       * `request`: An object containing information about the request to match
-        * `url`: A string specifying the url that you want to fake.
+        * `url`: A string specifying the url that you want to fake [can be a regular expression].
         * `method`: A case-insensitive string specifying what HTTP method to match.
         * `data`: An object matching post data.
         * `headers`: An object whose keys are used to determine if a request should be faked.
